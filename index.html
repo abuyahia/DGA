@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام المكونات - Design System</title>
+
+    <!-- استيراد الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ملفات CSS -->
+    <link rel="stylesheet" href="ramy_token.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="demo.css">
+  </head>
+  <body>
+
+    <div class="demo-container">
+      <h1 class="demo-title">مكتبة المكونات</h1>
+      <p class="demo-subtitle">جميع المكونات تستخدم نظام التصميم الموحّد (Design Tokens)</p>
+
+      <!-- قسم البطاقات -->
+      <section class="demo-section">
+        <h2 class="section-title">Feature Cards - بطاقات المميزات</h2>
+
+        <div class="cards-grid">
+
+          <!-- البطاقة الأولى: Organizational Structure -->
+          <div class="feature-card">
+            <div class="feature-card__icon-wrapper">
+              <svg class="feature-card__icon" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 18V16.8C9 16.3196 9 16.0794 9.10899 15.908C9.20487 15.7578 9.35785 15.6504 9.53551 15.6082C9.73831 15.5592 9.99074 15.6513 10.4956 15.8355L12 16.5L13.5044 15.8355C14.0093 15.6513 14.2617 15.5592 14.4645 15.6082C14.6422 15.6504 14.7951 15.7578 14.891 15.908C15 16.0794 15 16.3196 15 16.8V18M9.2 22H14.8C15.9201 22 16.4802 22 16.908 21.782C17.2843 21.5903 17.5903 21.2843 17.782 20.908C18 20.4802 18 19.9201 18 18.8V5.2C18 4.07989 18 3.51984 17.782 3.09202C17.5903 2.71569 17.2843 2.40973 16.908 2.21799C16.4802 2 15.9201 2 14.8 2H9.2C8.0799 2 7.51984 2 7.09202 2.21799C6.71569 2.40973 6.40973 2.71569 6.21799 3.09202C6 3.51984 6 4.0799 6 5.2V18.8C6 19.9201 6 20.4802 6.21799 20.908C6.40973 21.2843 6.71569 21.5903 7.09202 21.782C7.51984 22 8.07989 22 9.2 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+
+            <h3 class="feature-card__title">Organizational Structure</h3>
+
+            <button class="feature-card__arrow" aria-label="عرض التفاصيل">
+              <svg viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <!-- البطاقة الثانية: مثال آخر -->
+          <div class="feature-card">
+            <div class="feature-card__icon-wrapper feature-card__icon-wrapper--lavender">
+              <svg class="feature-card__icon" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 7C16 9.20914 14.2091 11 12 11C9.79086 11 8 9.20914 8 7C8 4.79086 9.79086 3 12 3C14.2091 3 16 4.79086 16 7Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 14C8.13401 14 5 17.134 5 21H19C19 17.134 15.866 14 12 14Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+
+            <h3 class="feature-card__title">إدارة الموظفين</h3>
+
+            <button class="feature-card__arrow" aria-label="عرض التفاصيل">
+              <svg viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <!-- البطاقة الثالثة: مثال آخر -->
+          <div class="feature-card">
+            <div class="feature-card__icon-wrapper feature-card__icon-wrapper--gold">
+              <svg class="feature-card__icon" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 11L12 14L22 4M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+
+            <h3 class="feature-card__title">المهام والمشاريع</h3>
+
+            <button class="feature-card__arrow" aria-label="عرض التفاصيل">
+              <svg viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- قسم الأزرار -->
+      <section class="demo-section">
+        <h2 class="section-title">Buttons - الأزرار</h2>
+
+        <div class="buttons-demo">
+          <button class="btn btn-primary">زر أساسي</button>
+          <button class="btn btn-secondary">زر ثانوي</button>
+          <button class="btn btn-outline">زر محدد</button>
+          <button class="btn btn-ghost">زر شفاف</button>
+        </div>
+      </section>
+
+      <!-- قسم البطاقات البسيطة -->
+      <section class="demo-section">
+        <h2 class="section-title">Info Cards - بطاقات المعلومات</h2>
+
+        <div class="cards-grid">
+          <div class="info-card">
+            <div class="info-card__header">
+              <span class="info-card__badge">جديد</span>
+            </div>
+            <h3 class="info-card__title">عنوان البطاقة</h3>
+            <p class="info-card__description">هذا نص تجريبي لوصف محتوى البطاقة. يمكن أن يحتوي على عدة أسطر من النص.</p>
+            <div class="info-card__footer">
+              <span class="info-card__date">منذ يومين</span>
+              <a href="#" class="info-card__link">اقرأ المزيد</a>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-card__header">
+              <span class="info-card__badge info-card__badge--warning">مهم</span>
+            </div>
+            <h3 class="info-card__title">بطاقة أخرى</h3>
+            <p class="info-card__description">مثال آخر على البطاقة مع محتوى مختلف.</p>
+            <div class="info-card__footer">
+              <span class="info-card__date">منذ 5 أيام</span>
+              <a href="#" class="info-card__link">اقرأ المزيد</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+  </body>
+</html>
